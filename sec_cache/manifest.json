@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T09:57:47+08:00",
+  "fetched_at": "2026-11-29T10:35:22+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,97 +16,97 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 296 ms"
+      "detail": "HTTP 200, 60 KB in 621 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=100",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 350 ms"
+      "detail": "HTTP 200, 60 KB in 302 ms"
     },
     {
       "name": "Earnings radar, page 3",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=200",
       "ok": true,
-      "detail": "HTTP 200, 60 KB in 311 ms"
+      "detail": "HTTP 200, 60 KB in 473 ms"
     },
     {
       "name": "Earnings radar, page 4",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-14&enddt=2026-11-28&from=300",
       "ok": true,
-      "detail": "HTTP 200, 17 KB in 227 ms"
+      "detail": "HTTP 200, 17 KB in 257 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 116 ms"
+      "detail": "HTTP 200, 148 KB in 65 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 54 ms"
+      "detail": "HTTP 200, 156 KB in 43 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 48 ms"
+      "detail": "HTTP 200, 153 KB in 37 ms"
     },
     {
       "name": "GLADSTONE CAPITAL CORP filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1143513/000119312526465633/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 192 ms"
+      "detail": "HTTP 200, 1 KB in 117 ms"
     },
     {
       "name": "GLADSTONE CAPITAL CORP press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1143513/000119312526465633/d175768dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 50 KB in 218 ms"
+      "detail": "HTTP 200, 50 KB in 91 ms"
     },
     {
       "name": "ALX ONCOLOGY HOLDINGS INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 98 ms"
+      "detail": "HTTP 200, 1 KB in 165 ms"
     },
     {
       "name": "ALX ONCOLOGY HOLDINGS INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526462188/alxo-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 228 KB in 158 ms"
+      "detail": "HTTP 200, 228 KB in 66 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 98 ms"
+      "detail": "HTTP 200, 3,175 KB in 97 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 122 ms"
+      "detail": "HTTP 200, 4,447 KB in 94 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 81 ms"
+      "detail": "HTTP 200, 2,745 KB in 59 ms"
     },
     {
       "name": "GLADSTONE CAPITAL CORP company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001143513.json",
       "ok": true,
-      "detail": "HTTP 200, 856 KB in 67 ms"
+      "detail": "HTTP 200, 856 KB in 173 ms"
     },
     {
       "name": "ALX ONCOLOGY HOLDINGS INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001810182.json",
       "ok": true,
-      "detail": "HTTP 200, 1,142 KB in 157 ms"
+      "detail": "HTTP 200, 1,142 KB in 230 ms"
     }
   ],
   "files": [
