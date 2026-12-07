@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-06T10:41:32+08:00",
+  "fetched_at": "2026-12-07T10:26:41+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-11-21",
-    "end": "2026-12-05",
+    "start": "2026-11-22",
+    "end": "2026-12-06",
     "first_run": false,
     "note": "The last radar run was more than 14 days ago, so the radar looked back 14 days only."
   },
@@ -14,110 +14,110 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-21&enddt=2026-12-05",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 143 ms"
+      "detail": "HTTP 200, 59 KB in 130 ms"
     },
     {
       "name": "Earnings radar, page 2",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-21&enddt=2026-12-05&from=100",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-11-22&enddt=2026-12-06&from=100",
       "ok": true,
-      "detail": "HTTP 200, 43 KB in 139 ms"
+      "detail": "HTTP 200, 43 KB in 69 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 79 ms"
+      "detail": "HTTP 200, 148 KB in 129 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 70 ms"
+      "detail": "HTTP 200, 156 KB in 79 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 57 ms"
+      "detail": "HTTP 200, 153 KB in 73 ms"
     },
     {
-      "name": "Ulta Beauty, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/index.json",
+      "name": "INGLES MARKETS INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 93 ms"
+      "detail": "HTTP 200, 1 KB in 261 ms"
     },
     {
-      "name": "Ulta Beauty, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm",
+      "name": "INGLES MARKETS INC filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/0001437749-26-038232-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 455 KB in 175 ms"
+      "detail": "HTTP 200, 10 KB in 179 ms"
     },
     {
-      "name": "Rubrik, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/index.json",
+      "name": "INGLES MARKETS INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/50493/000143774926038232/ex_1050620.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 115 ms"
+      "detail": "HTTP 200, 136 KB in 143 ms"
     },
     {
-      "name": "Rubrik, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
+      "name": "UiPath, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/index.json",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 58 ms"
+      "detail": "HTTP 200, 1 KB in 272 ms"
     },
     {
-      "name": "Rubrik, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
+      "name": "UiPath, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 299 KB in 58 ms"
+      "detail": "HTTP 200, 393 KB in 367 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 98 ms"
+      "detail": "HTTP 200, 3,175 KB in 190 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 100 ms"
+      "detail": "HTTP 200, 4,447 KB in 121 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 96 ms"
+      "detail": "HTTP 200, 2,745 KB in 121 ms"
     },
     {
-      "name": "Ulta Beauty, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403568.json",
+      "name": "INGLES MARKETS INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050493.json",
       "ok": true,
-      "detail": "HTTP 200, 2,500 KB in 165 ms"
+      "detail": "HTTP 200, 1,909 KB in 290 ms"
     },
     {
-      "name": "Rubrik, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001943896.json",
+      "name": "UiPath, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001734722.json",
       "ok": true,
-      "detail": "HTTP 200, 606 KB in 196 ms"
+      "detail": "HTTP 200, 1,424 KB in 170 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000050493.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001403568.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001943896.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001734722.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
     "efts.sec.gov_search-index_from100.json",
-    "www.sec.gov_Archives_edgar_data_1403568_000110465926134325_index.json",
-    "www.sec.gov_Archives_edgar_data_1403568_000110465926134325_ulta-ex99d1.htm",
-    "www.sec.gov_Archives_edgar_data_1943896_000194389626000063_0001943896-26-000063-index.htm",
-    "www.sec.gov_Archives_edgar_data_1943896_000194389626000063_index.json",
-    "www.sec.gov_Archives_edgar_data_1943896_000194389626000063_rubrikinc-991pressrelease1.htm"
+    "www.sec.gov_Archives_edgar_data_1734722_000173472226000053_index.json",
+    "www.sec.gov_Archives_edgar_data_1734722_000173472226000053_path-20261031xex991.htm",
+    "www.sec.gov_Archives_edgar_data_50493_000143774926038232_0001437749-26-038232-index.htm",
+    "www.sec.gov_Archives_edgar_data_50493_000143774926038232_ex_1050620.htm",
+    "www.sec.gov_Archives_edgar_data_50493_000143774926038232_index.json"
   ]
 }
