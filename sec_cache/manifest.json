@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T09:45:19+08:00",
+  "fetched_at": "2026-12-17T09:53:51+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 59 KB in 627 ms"
+      "detail": "HTTP 200, 59 KB in 934 ms"
     },
     {
       "name": "Earnings radar, page 2",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-16&from=100",
       "ok": true,
-      "detail": "HTTP 200, 57 KB in 525 ms"
+      "detail": "HTTP 200, 57 KB in 552 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 118 ms"
+      "detail": "HTTP 200, 149 KB in 49 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 124 ms"
+      "detail": "HTTP 200, 156 KB in 19 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 46 ms"
+      "detail": "HTTP 200, 153 KB in 25 ms"
     },
     {
       "name": "Rent the Runway, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 177 ms"
+      "detail": "HTTP 200, 1 KB in 131 ms"
     },
     {
       "name": "Rent the Runway, Inc. filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/0001468327-26-000107-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 298 ms"
+      "detail": "HTTP 200, 10 KB in 138 ms"
     },
     {
       "name": "Rent the Runway, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1468327/000146832726000107/q32026earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 248 KB in 315 ms"
+      "detail": "HTTP 200, 248 KB in 125 ms"
     },
     {
       "name": "TORO CO filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 79 ms"
+      "detail": "HTTP 200, 1 KB in 132 ms"
     },
     {
       "name": "TORO CO press release",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm",
       "ok": true,
-      "detail": "HTTP 200, 444 KB in 259 ms"
+      "detail": "HTTP 200, 444 KB in 117 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 100 ms"
+      "detail": "HTTP 200, 3,175 KB in 44 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 95 ms"
+      "detail": "HTTP 200, 4,447 KB in 85 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 165 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
       "name": "Rent the Runway, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001468327.json",
       "ok": true,
-      "detail": "HTTP 200, 892 KB in 156 ms"
+      "detail": "HTTP 200, 892 KB in 82 ms"
     },
     {
       "name": "TORO CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000737758.json",
       "ok": true,
-      "detail": "HTTP 200, 3,682 KB in 85 ms"
+      "detail": "HTTP 200, 3,682 KB in 57 ms"
     }
   ],
   "files": [
